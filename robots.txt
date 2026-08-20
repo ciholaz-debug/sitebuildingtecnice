@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Замініть example.com на свій домен
+Sitemap: https://example.com/sitemap.xml
